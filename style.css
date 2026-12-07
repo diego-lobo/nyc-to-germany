@@ -102,6 +102,10 @@ h3 { font-size: 21px; font-weight: 700; margin: 0 0 10px; }
 .bi-row h3 { margin-bottom: 6px; }
 .bi-row p:first-of-type { margin-top: 0; }
 .bi-row [lang="en"] { color: var(--muted); }
+.bi-sources { font-size: 14px; color: var(--muted); margin: -10px 0 30px; }
+
+/* DAAD section */
+#deutschland h3 { margin-top: 34px; }
 
 /* Gallery */
 .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
